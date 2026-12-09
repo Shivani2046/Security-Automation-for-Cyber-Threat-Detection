@@ -1,0 +1,5 @@
+# Local block list (one domain or URL per line). SOAR "Block URL" actions are stored in the database, not here.
+# Entries below are fictional demo domains used by the built-in samples.
+secure-sbi-kyc-update.xyz
+paypa1-account-verify.top
+amaz0n-refund-center.click

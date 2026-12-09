@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Environment & runtime logs
+.env
+.env.local
+.env.*.local
+backend/logs/
+*.log
+
+# Node / Vite
+node_modules/
+.vite/
+
+# Companion intermediate build artifacts (keeping companion/dist and frontend/dist)
+companion/build/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp

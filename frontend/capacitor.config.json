@@ -1,0 +1,9 @@
+{
+  "appId": "com.threatshield.app",
+  "appName": "ThreatShield",
+  "webDir": "dist",
+  "server": {
+    "url": "https://threatshield-frontend-eqwl.onrender.com",
+    "cleartext": true
+  }
+}

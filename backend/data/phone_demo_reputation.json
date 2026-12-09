@@ -1,0 +1,5 @@
+{
+  "+911409990001": {"category": "Telemarketing", "reports": 214, "weight": 30, "note": "DEMO sample"},
+  "+2252300000042": {"category": "Scam", "reports": 88, "weight": 35, "note": "DEMO sample"},
+  "+918000000007": {"category": "Fraud", "reports": 132, "weight": 55, "note": "DEMO sample"}
+}
